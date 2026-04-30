@@ -1,0 +1,60 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# PyInstaller
+*.manifest
+*.pyz
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# Trained models / large binaries
+saved_models/
+models/*.h5
+models/*.pt
+models/*.pth
+models/*.onnx
+models/*.pkl
+
+# Generated outputs
+results/
+Paramter/
+Share/
+X-Ray image inspection/
+
+# Datasets / sample images (not tracked)
+Data/
+*.bmp
+Def*.jpg
+def*.jpg
+Tem*.jpg
+Them.jpg
+Grid*.csv
+_good_left.png
+composite_*.png
+debug_*.png
+
+# Docs artifacts
+*.pptx
